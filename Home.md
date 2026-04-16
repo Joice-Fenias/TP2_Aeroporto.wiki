@@ -4,7 +4,7 @@
 
 ##  Organização do Projeto
 Para garantir a **completude e qualidade** da documentação, estruturamos o código de forma modular:
-* **`main.py`**: Ponto de entrada. [cite_start]Gere o menu e a interface de consola (apenas texto, conforme o enunciado)[cite: 30].
+* **`main.py`**: Ponto de entrada. Gere o menu e a interface de consola (apenas texto, conforme o enunciado)[cite: 30].
 * **`src/modelos.py`**: Contém as classes base (Passageiro, Voo, Bilhete).
 * **`src/bilhetes.py`**: Lógica das operações **CRUD** (Create, Read, Update, Delete).
 * **`src/base_dados.py`**: Gestão do armazenamento de dados (JSON/CSV).
@@ -21,7 +21,7 @@ Para garantir a **completude e qualidade** da documentação, estruturamos o có
 * **Wiki**: Esta Wiki deve ser atualizada com diagramas ou esquemas da aplicação sempre que necessário.
 
 ##  Prazos e Metodologia
-* **Entrega TP2**: 26 de abril de 2026[cite: 23].
+* **Entrega TP2**: 26 de abril de 2026.
 * **Metodologia**: Continuamos a usar Agile/Scrum, focando na implementação das User Stories definidas no TP1.
 
 ---

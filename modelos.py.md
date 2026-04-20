@@ -98,7 +98,7 @@ Os eventos são ordenados cronologicamente.
 
 O sistema suporta dois tipos de voos através de herança:
 
-### 🇵🇹 VooNacional
+###  VooNacional
 - Herda da classe `Voo`
 - Representa voos dentro do mesmo país
 - Não possui custos adicionais

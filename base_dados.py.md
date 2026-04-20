@@ -54,5 +54,5 @@ Guarda os dados atualizados no ficheiro JSON.
 
 ## Conclusão
 
-Este módulo garante que os dados do sistema não se perdem ao fechar o programa.  
-Funciona como uma base de dados simples em ficheiro, usando `JSON`.
+- Este módulo garante que os dados do sistema não se perdem ao fechar o programa.  
+- Funciona como uma base de dados simples em ficheiro, usando `JSON`.

@@ -94,6 +94,23 @@ O sistema permite obter um histórico consolidado de todas as transações:
 Os eventos são ordenados cronologicamente.
 
 ---
+##  Tipos de Voo
+
+O sistema suporta dois tipos de voos através de herança:
+
+### 🇵🇹 VooNacional
+- Herda da classe `Voo`
+- Representa voos dentro do mesmo país
+- Não possui custos adicionais
+
+###  VooInternacional
+- Herda da classe `Voo`
+- Representa voos entre países
+- Inclui uma taxa adicional (`taxa_internacional`)
+
+### Implementação:
+- O tipo de voo é diferenciado dinamicamente
+- Utiliza polimorfismo para alterar a apresentação (`__str__`)
 
 ##  Conclusão
 

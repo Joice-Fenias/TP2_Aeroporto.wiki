@@ -6,7 +6,7 @@
 Para garantir a **completude e qualidade** da documentação, estruturamos o código de forma modular:
 * **`main.py`**: Ponto de entrada. Gere o menu e a interface de consola (apenas texto, conforme o enunciado)[cite: 30].
 * **`src/modelos.py`**: Contém as classes base (Passageiro, Voo, Bilhete).
-* **`src/bilhetes.py`**: Lógica das operações **CRUD** (Create, Read, Update, Delete).
+* **`src/consola.py`**: Lógica das operações **CRUD** (Create, Read, Update, Delete).
 * **`src/base_dados.py`**: Gestão do armazenamento de dados (JSON/CSV).
 
 ##  Fluxo de Trabalho (Git Workflow)

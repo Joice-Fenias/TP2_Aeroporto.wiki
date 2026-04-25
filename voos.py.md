@@ -1,7 +1,7 @@
-````md
-# 🛫 Tabela de Voos (`voos.py`)
+````
+# Tabela de Voos (`voos.py`)
 
-## 📌 Descrição
+##  Descrição
 
 O ficheiro `voos.py` contém uma tabela fixa de horários de voos para o Aeroporto de Faro.
 
@@ -9,7 +9,7 @@ Esta estrutura serve como base inicial de dados, permitindo simular voos reais s
 
 ---
 
-## 🧱 Estrutura de Dados
+##  Estrutura de Dados
 
 A tabela é representada por um dicionário:
 
@@ -23,7 +23,7 @@ TABELA_HORARIOS = {
 
 ---
 
-## ✈️ Campos de Cada Voo
+##  Campos de Cada Voo
 
 * **voo** → Código do voo
 * **destino** → Cidade de destino
@@ -34,21 +34,21 @@ TABELA_HORARIOS = {
 
 ---
 
-## 🌍 Tipos de Voo
+##  Tipos de Voo
 
 ### 🇵🇹 Nacional (`N`)
 
 * Voos dentro do país
 * Não possuem taxa adicional
 
-### 🌍 Internacional (`I`)
+###  Internacional (`I`)
 
 * Voos entre países
 * Incluem taxa adicional (`taxa`)
 
 ---
 
-## 🧠 Exemplo de Voo
+##  Exemplo de Voo
 
 ```python
 {
@@ -63,7 +63,7 @@ TABELA_HORARIOS = {
 
 ---
 
-## ⚙️ Utilização no Sistema
+##  Utilização no Sistema
 
 Esta tabela pode ser usada para:
 
@@ -74,7 +74,7 @@ Esta tabela pode ser usada para:
 
 ---
 
-## 🔄 Integração
+##  Integração
 
 Pode ser integrada com:
 
@@ -84,7 +84,7 @@ Pode ser integrada com:
 
 ---
 
-## 🚀 Possíveis Melhorias
+##  Possíveis Melhorias
 
 * Adicionar origem dos voos
 * Incluir estado (embarque, atraso, cancelado)
@@ -93,7 +93,7 @@ Pode ser integrada com:
 
 ---
 
-## 🧠 Conclusão
+##  Conclusão
 
 O ficheiro `voos.py` fornece uma base estruturada e organizada de voos, permitindo:
 
